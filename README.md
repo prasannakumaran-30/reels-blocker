@@ -2,7 +2,9 @@
 
 An Android app that keeps Instagram useful and takes the Reels out of it. Stories, posts and DMs work as normal. The Reels tab, reels from Search, and suggested reels in the feed get bounced back the moment they open. Reels from people you follow still play.
 
-▶️ **[Watch the 20-second intro video](media/reels-blocker-intro.mp4)**
+![Reels Blocker intro](media/reels-blocker-intro.gif)
+
+▶️ [Watch it with sound (MP4)](media/reels-blocker-intro.mp4)
 
 <!-- Add screenshots here, e.g.
 <p>
